@@ -1,0 +1,29 @@
+## Interface: 20504
+## Version: 2024.5.3
+## Title: AddonTemplate |cff1784d1TBC|r
+## Notes: {{Addon-Short-Description}}
+## Author: kapresoft@gmail.com
+## DefaultState: enabled
+## SavedVariables: ADT_DB, ADT_LOG_LEVEL, ADT_DEBUG_MODE, ADT_DEBUG_ENABLED_CATEGORIES
+## SavedVariablesPerCharacter: ADT_CHARACTER_DB
+## LoadManagers: AddonLoader
+
+## X-LoadOn-Always: delayed
+## X-Credits: kapresoft@gmail.com
+## X-Category: Combat
+## X-License: All Rights Reserved: You are free to fork and modify on GitHub, please ask us about anything else.
+
+## X-Github-Repo: {{GithubProjectUrl}}
+## X-Github-Issues: {{GithubProjectUrl}}/issues
+## X-CurseForge: https://www.curseforge.com/wow/addons/{{curse-project-name}}
+## X-Curse-Project-ID: {{curse-project-id}}
+## X-Github-Project-Author: Tony Lagnada
+## X-Github-Project-Hash: 0f99f6068cd68888bf673c76b1b28ae050702016
+## X-Github-Project-Last-Changed-Date: 2024-05-15T01:54:04Z
+## X-Github-Project-Version: 2024.5.3
+
+# To get the Interface/Build Info
+# /dump select(4, GetBuildInfo())
+
+Core\TBC.lua
+Core\_Core.xml
